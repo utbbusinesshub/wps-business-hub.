@@ -1,0 +1,10 @@
+{
+  "name": "WPS Business Hub",
+  "short_name": "WPS Hub",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f5f9",
+  "theme_color": "#142c49",
+  "description": "Personal CRM for Warisan Perkasa Security"
+}
